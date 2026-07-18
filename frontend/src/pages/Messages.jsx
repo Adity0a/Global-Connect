@@ -11,7 +11,7 @@ import {
   AttachFile
 } from "@mui/icons-material";
 
-const socket = io("http://localhost:5003");
+const socket = io(import.meta.env.VITE_SOCKET_URL || "http://localhost:5003");
 
 const Messages = () => {
   const { user: currentUser } = useContext(UserContext);
